@@ -1,0 +1,10 @@
+{
+  "name": "juvs-books-netlify",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "JUV'S BOOKS : librairie numérique sur Netlify (fonctions + Blobs), paiement CinetPay",
+  "scripts": { "test": "node --test tests/e2e.test.mjs" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "@netlify/blobs": "^11.1.15", "pdf-lib": "^1.17.1" }
+}
